@@ -1,0 +1,1 @@
+{ "extends": "base.json", "name": "hyb-g", "vec": { "gate": "genByAnnot", "gateRadius": 3, "gateThresh": 0.15 } }

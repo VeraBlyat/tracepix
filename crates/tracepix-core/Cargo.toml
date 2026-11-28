@@ -1,0 +1,13 @@
+[package]
+name = "tracepix-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "TracePix core: photo -> CAD line drawing (SVG/DXF) with local generative AI"
+
+[dependencies]
+anyhow.workspace = true
+image.workspace = true
+ort.workspace = true
+serde_json.workspace = true
+tiny-skia = { version = "0.11", default-features = false, features = ["std", "simd"] }

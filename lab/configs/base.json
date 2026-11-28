@@ -1,0 +1,44 @@
+{
+  "name": "base",
+  "mode": "txt2img",
+  "cutout": "flag",
+  "annotator": "lineart",
+  "annLong": 768,
+  "gen": {
+    "long": 512,
+    "prompt": "clean technical line drawing of {subject}, black ink outlines on pure white background, thin uniform line weight, vector line art, CAD drawing, minimal, no shading, high contrast, monochrome",
+    "negative": "color, colorful, shading, shadow, gradient, gray, hatching, cross-hatching, texture, noise, photo, photorealistic, 3d render, painting, sketchy, rough, messy lines, double lines, thick lines, blurry, background, frame, border, text, watermark, signature, lowres, jpeg artifacts",
+    "useCaption": false,
+    "genericSubject": "the subject",
+    "ctrl": 1,
+    "steps": 25,
+    "cfg": 7,
+    "sampler": "dpm++2m",
+    "scheduler": "karras",
+    "seed": 42,
+    "vaeTiling": false,
+    "strength": 0.6,
+    "init": "lines",
+    "runtimeFlags": [
+      "--max-vram",
+      "0",
+      "--mmap"
+    ]
+  },
+  "vec": {
+    "traceLong": 1536,
+    "high": 0.5,
+    "low": 0.3,
+    "maskDilate": 3,
+    "minArea": 12,
+    "linkGap": 7,
+    "minLen": 20,
+    "spurLen": 10,
+    "smoothSigma": 2,
+    "fitError": 1.6,
+    "outline": true,
+    "gate": false,
+    "gateRadius": -1,
+    "gateThresh": 0.1
+  }
+}

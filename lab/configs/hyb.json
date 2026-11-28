@@ -1,0 +1,2 @@
+{ "extends": "p2.json", "name": "hyb", "traceAnnLong": 1024,
+  "vec": { "gate": "annotByGen", "gateRadius": 3, "gateThresh": 0.4, "high": 0.3, "low": 0.15 } }

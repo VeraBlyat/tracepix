@@ -1,0 +1,33 @@
+[workspace]
+resolver = "3"
+members = ["crates/tracepix-core", "crates/tracepix-cli", "crates/tracepix-app"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+tracepix-core = { path = "crates/tracepix-core" }
+anyhow = "1"
+thiserror = "2"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+ort = "=2.0.0-rc.15"
+ndarray = "0.16"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 16
+debug = false
+
+# Image processing is far too slow unoptimised; keep deps optimised in dev.
+[profile.dev.package."*"]
+opt-level = 2
+
+# The core's raster loops (thinning, tracing, blurs) are ~10-50x slower unoptimised; keep the
+# core optimised in dev builds too, so the app's debug builds convert at release speed.
+[profile.dev.package.tracepix-core]
+opt-level = 3

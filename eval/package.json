@@ -1,0 +1,15 @@
+{
+  "name": "tracepix-eval",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "sharp": "^0.35.5"
+  },
+  "scripts": {
+    "analyze": "node analyze-refs.mjs",
+    "baseline": "node make-baseline.mjs && node compare.mjs --ours baseline --out reports/baseline",
+    "self-check": "node compare.mjs --ours ../../site/examples --out reports/self",
+    "compare": "node compare.mjs"
+  }
+}

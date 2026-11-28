@@ -1,0 +1,3 @@
+{ "extends": "best3.json", "name": "final",
+  "gen": { "long": 512, "vaeTiling": false, "steps": 15 },
+  "normal": { "vec": { "texDens": 0.10 } } }

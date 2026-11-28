@@ -1,0 +1,2 @@
+{ "extends": "hyb.json", "name": "hybt",
+  "normal": { "vec": { "texSigma": 6, "texLen": 40, "texDens": 0.12 } } }

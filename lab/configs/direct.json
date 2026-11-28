@@ -1,0 +1,1 @@
+{ "extends": "base.json", "name": "direct", "mode": "direct", "vec": { "high": 0.35, "low": 0.15 } }

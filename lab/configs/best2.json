@@ -1,0 +1,5 @@
+{ "extends": "best.json", "name": "best2",
+  "gen": { "long": 768, "vaeTiling": true },
+  "vec": { "ridge": true, "ridgeSigma": 1.0 },
+  "tracePreFilter": { "blur": 1.5 },
+  "fullFrame": { "tracePreFilter": null } }

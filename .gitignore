@@ -1,0 +1,36 @@
+# Rust build output
+target/
+**/target/
+
+# Packaged app and bundled runtime (sd-cli, CUDA DLLs, models: several GB)
+dist/
+runtime/sd/
+runtime/models/
+*.safetensors
+*.onnx
+*.gguf
+*.zip
+
+# Node
+node_modules/
+
+# Generated experiment / evaluation outputs
+lab/runs/
+lab/cache/
+lab/scratch/
+lab/out-*/
+eval/baseline/
+eval/reports/
+eval/reference-renders/
+
+# Screenshots contain third-party example photos
+docs/screenshots/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# Lab scratch logs
+lab/*.txt

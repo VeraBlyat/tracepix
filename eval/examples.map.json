@@ -1,0 +1,113 @@
+{
+  "_doc": "Paths are relative to this file. id = stem our SVGs must use (also accepted: reference or photo stem).",
+  "examples": [
+    {
+      "id": "ikebana-arrangement",
+      "caption": "Ikebana",
+      "photo": "../../site/examples/Ikebana_(17307134205)_crop_web.jpg",
+      "reference": "../../site/examples/20261016-0056-pixtrace-ikebana-arrangement.svg",
+      "detailed": true,
+      "cutout": true,
+      "note": "Photo cropped."
+    },
+    {
+      "id": "rocking-chair",
+      "caption": "Shaker Rocking Chair",
+      "photo": "../../site/examples/Shaker_no._7_rocking_chair_Rocking_Chair,_1878–1910_(CH_18460985-2)_web.jpg",
+      "reference": "../../site/examples/20261015-2234-pixtrace-rocking-chair.svg",
+      "detailed": false,
+      "cutout": true,
+      "note": null
+    },
+    {
+      "id": "vintage-daffodils",
+      "caption": "Vintage Daffodils",
+      "photo": "../../site/examples/1981_Daffodils_(Narcissus)_crop_web.jpg",
+      "reference": "../../site/examples/20261003-1430-pixtrace-vintage-daffodils.svg",
+      "detailed": true,
+      "cutout": true,
+      "note": null
+    },
+    {
+      "id": "elderly-pedestrian",
+      "caption": "Elderly Man with Cane",
+      "photo": "../../site/examples/pexels-fatih-ozer-1210647600-31631200_crop_web.jpg",
+      "reference": "../../site/examples/20261010-1326-pixtrace-elderly-pedestrian.svg",
+      "detailed": false,
+      "cutout": true,
+      "note": null
+    },
+    {
+      "id": "ca-doro",
+      "caption": "Ca' d'Oro, Venice",
+      "photo": "../../site/examples/Ca'_d'Oro_(Contarini)_Venedig_crop_web.jpg",
+      "reference": "../../site/examples/20261016-0034-pixtrace-ca-doro.svg",
+      "detailed": false,
+      "cutout": true,
+      "note": "Photo cropped."
+    },
+    {
+      "id": "minoan-jug",
+      "caption": "Floral Style Jug",
+      "photo": "../../site/examples/LM_IB_floral_style_-_Reed_Painter_-_beaked_jug_from_Phaistos_-_Herakleion_AM_3962_web.jpg",
+      "reference": "../../site/examples/20261010-1234-pixtrace-minoan-jug.svg",
+      "detailed": true,
+      "cutout": true,
+      "note": null
+    },
+    {
+      "id": "goose-pagoda",
+      "caption": "Giant Wild Goose Pagoda",
+      "photo": "../../site/examples/Giant_Wild_Goose_Pagoda_web.jpg",
+      "reference": "../../site/examples/20261003-0030-pixtrace-goose-pagoda.svg",
+      "detailed": true,
+      "cutout": false,
+      "note": null
+    },
+    {
+      "id": "english-oak",
+      "caption": "Young Oak Tree",
+      "photo": "../../site/examples/Young_oak_tree_-_geograph.org.uk_-_5392656_edit_web.jpg",
+      "reference": "../../site/examples/20261004-1659-pixtrace-english-oak.svg",
+      "detailed": true,
+      "cutout": true,
+      "note": null
+    },
+    {
+      "id": "apatura-ilia",
+      "caption": "Lesser Purple Emperor",
+      "photo": "../../site/examples/Lesser_purple_emperor_(Apatura_ilia_ilia_f._clytie)_web.jpg",
+      "reference": "../../site/examples/20261003-1246-pixtrace-apatura-ilia.svg",
+      "detailed": true,
+      "cutout": true,
+      "note": null
+    },
+    {
+      "id": "street-style",
+      "caption": "Fashionable Woman in Abuja",
+      "photo": "../../site/examples/pexels-kaybee-photography-664870201-40114330_crop_web.jpg",
+      "reference": "../../site/examples/20261010-1323-pixtrace-street-style.svg",
+      "detailed": false,
+      "cutout": true,
+      "note": null
+    },
+    {
+      "id": "eilean-donan",
+      "caption": "Eilean Donan Castle",
+      "photo": "../../site/examples/Eilean_Donan_castle_-_95mm_web.jpg",
+      "reference": "../../site/examples/20261012-1156-pixtrace-eilean-donan.svg",
+      "detailed": false,
+      "cutout": false,
+      "note": null
+    },
+    {
+      "id": "lindaraja-mirador",
+      "caption": "Mirador of Lindaraja",
+      "photo": "../../site/examples/Alhambra_Mirador_of_Lindaraja_DSCF6943_edit_web.jpg",
+      "reference": "../../site/examples/20261010-1456-pixtrace-lindaraja-mirador.svg",
+      "detailed": true,
+      "cutout": false,
+      "note": null
+    }
+  ]
+}

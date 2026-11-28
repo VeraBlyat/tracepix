@@ -1,0 +1,2 @@
+{ "extends": "hybt.json", "name": "best", "fullFrameMode": "direct",
+  "detailed": { "traceAnnLong": 1536, "vec": { "high": 0.2, "low": 0.1, "minLen": 12, "spurLen": 6 } } }

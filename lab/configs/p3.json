@@ -1,0 +1,6 @@
+{ "extends": "best.json", "name": "p3",
+  "vec": { "ridge": true, "ridgeSigma": 1.0 },
+  "gen": {
+    "prompt": "(black and white line art:1.3), coloring book page, clean thin black outlines on a (pure white background:1.2), simple vector line drawing, no fill, no shading",
+    "negative": "(color:1.4), (photo:1.3), realistic, 3d render, shading, shadow, gradient, gray, hatching, cross-hatching, stippling, texture, filled black areas, solid black, blurry, noise, dots, text, watermark",
+    "ctrl": 1.2 } }

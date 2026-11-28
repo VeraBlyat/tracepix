@@ -1,0 +1,5 @@
+{ "extends": "base.json", "name": "p2",
+  "gen": {
+    "prompt": "coloring book page of {subject}, clean black line art, outline only, thin even black lines on a plain white background, simple, flat, no shading",
+    "negative": "shading, shadow, hatching, cross-hatching, stippling, texture, gray, gradient, filled black areas, solid black, color, photo, realistic, blurry, noise, dots, background, text, watermark",
+    "ctrl": 1.2 } }

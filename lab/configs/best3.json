@@ -1,0 +1,3 @@
+{ "extends": "best2.json", "name": "best3",
+  "normal": { "vec": { "high": 0.45, "low": 0.25, "texSigma": 6, "texLen": 40, "texDens": 0.08, "minLen": 40, "spurLen": 16 } },
+  "fullFrame": { "tracePreFilter": null, "vec": { "texSigma": 0 } } }

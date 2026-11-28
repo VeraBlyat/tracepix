@@ -1,0 +1,13 @@
+[package]
+name = "tracepix-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "tracepix-cli"
+path = "src/main.rs"
+
+[dependencies]
+tracepix-core.workspace = true
+anyhow.workspace = true

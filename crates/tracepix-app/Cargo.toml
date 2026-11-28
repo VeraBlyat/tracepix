@@ -1,0 +1,30 @@
+[package]
+name = "tracepix-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "TracePix desktop app: photo to CAD line drawing"
+build = "build.rs"
+
+[[bin]]
+name = "TracePix"
+path = "src/main.rs"
+
+[features]
+default = ["real"]
+# Build against the real tracepix-core.
+real = ["dep:tracepix-core"]
+# UI development: real tracepix-core types/runtime checks/SVG->DXF, but `convert` is
+# simulated in-crate (no GPU, no models). cargo build -p tracepix-app --features mock
+mock = ["real"]
+
+[dependencies]
+tracepix-core = { workspace = true, optional = true }
+gpui-kit = "=0.11.0"
+anyhow.workspace = true
+image.workspace = true
+serde_json.workspace = true
+rfd = { version = "0.15", default-features = false }
+
+[build-dependencies]
+embed-resource = "3"
